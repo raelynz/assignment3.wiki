@@ -22,6 +22,8 @@ Welcome to the assignment3 wiki!
 ![product_image3](https://github.com/raelynz/assignment3/assets/126759657/2778201b-a9ff-4007-a88d-844269f7f0ea)
 ![product_image4](https://github.com/raelynz/assignment3/assets/126759657/eb7c2b76-943a-4d32-8612-1ac537f27c15)
 ![product_image5](https://github.com/raelynz/assignment3/assets/126759657/63c9bdd1-c545-4446-be9d-1e9832d25344)
+![star image](https://github.com/raelynz/assignment3/assets/126759657/eae7cd91-8fe0-4dd8-b5ec-5967b323b1d7)
+
 
 ![plan_by_space_image1](https://github.com/raelynz/assignment3/assets/126759657/31a84e3f-09b5-4b0b-8e2b-429a5ab2be0f)
 ![plan_by_space_image2](https://github.com/raelynz/assignment3/assets/126759657/9f6e999e-6d00-44fe-bc87-575fdf841744)
